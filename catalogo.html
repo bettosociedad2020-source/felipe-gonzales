@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo - Gonza Importaciones y Distribuciones</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo-firma">
+            <img src="videos/beto.gif" alt="Felipe Gonzales">
+        </a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="informacion.html">Información</a></li>
+                <li><a href="catalogo.html" class="activo">Catálogo</a></li>
+                <li><a href="reservas.html">Reservas</a></li>
+                <li><a href="premios.html">Premios</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="hero-cuadricula fondo-desenfocado">
+        <div class="capa-blur"></div>
+        <div class="particulas-catalogo">
+            <span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+
+        <div class="contenido-catalogo">
+            <div class="contenido-central">
+                <div class="etiqueta-superior">OFERTAS ESPECIALES • 10% DE DESCUENTO</div>
+                <h1>CATÁLOGO DE PRODUCTOS</h1>
+                <h2>GONZA IMPORTACIONES Y DISTRIBUCIONES</h2>
+            </div>
+
+            <!-- CARRUSEL DE 5 FOTOS -->
+            <div class="slider-container">
+                <input type="radio" name="slider" id="slide1" checked>
+                <input type="radio" name="slider" id="slide2">
+                <input type="radio" name="slider" id="slide3">
+                <input type="radio" name="slider" id="slide4">
+                <input type="radio" name="slider" id="slide5">
+
+                <div class="slides">
+                    <div class="slide">
+                        <div class="marco-placeholder-banner"><img src="img/banner1.png" alt="PON TU FOTO 1 AQUÍ (img/banner1.jpg)"></div>
+                        <div class="slide-caption"><h3>INCOTEC</h3><p>MODULO DE APLICACION WEB</p></div>
+                    </div>
+                    <div class="slide">
+                        <div class="marco-placeholder-banner"><img src="img/banner2.png" alt="PON TU FOTO 2 AQUÍ (img/banner2.jpg)"></div>
+                        <div class="slide-caption"><h3>INCOTEC</h3><p>MODULO DE APLICACION WEB</p></div>
+                    </div>
+                    <div class="slide">
+                        <div class="marco-placeholder-banner"><img src="img/banner3.png" alt="PON TU FOTO 3 AQUÍ (img/banner3.jpg)"></div>
+                        <div class="slide-caption"><h3>INCOTEC</h3><p>MODULO DE APLICACION WEB</p></div>
+                    </div>
+                    <div class="slide">
+                        <div class="marco-placeholder-banner"><img src="img/banner4.png" alt="PON TU FOTO 4 AQUÍ (img/banner4.jpg)"></div>
+                        <div class="slide-caption"><h3>INCOTEC</h3><p>MODULO DE APLICACION WEB</p></div>
+                    </div>
+                    <div class="slide">
+                        <div class="marco-placeholder-banner"><img src="img/banner5.png" alt="PON TU FOTO 5 AQUÍ (img/banner5.jpg)"></div>
+                        <div class="slide-caption"><h3>INCOTEC</h3><p>MODULO DE APLICACION WEB</p></div>
+                    </div>
+                </div>
+
+                <div class="slider-nav">
+                    <label for="slide1"></label><label for="slide2"></label><label for="slide3"></label><label for="slide4"></label><label for="slide5"></label>
+                </div>
+            </div>
+
+            <!-- 15 PRODUCTOS SEGUIDOS HACIA ABAJO (2 COLUMNAS) -->
+            <section class="galeria-productos">
+                <h2 class="titulo-seccion">NUESTROS PRODUCTOS EN OFERTA</h2>
+                <div class="grid-dos-columnas">
+
+                    <article class="tarjeta-horizontal">
+                        <div class="caja-foto"><span class="etiqueta-oferta">-15%</span><img src="img/prod1.jpg" alt="PON FOTO 1 AQUÍ"><span class="texto-hover-foto">01. VER DETALLE</span></div>
+                        <div class="caja-detalle"><span class="dato-marca">MARCA: PON MARCA</span><h3>PRODUCTO 1</h3><p>PON DETALLE DEL PRODUCTO 1.</p><div class="caja-precios"><span class="precio-normal">Normal: S/ 000.00</span><span class="precio-oferta">Oferta: S/ 000.00</span></div></div>
+                    </article>
+
+                    <article class="tarjeta-horizontal">
+                        <div class="caja-foto"><span class="etiqueta-oferta">-15%</span><img src="img/prod2.jpg" alt="PON FOTO 2 AQUÍ"><span class="texto-hover-foto">02. VER DETALLE</span></div>
+                        <div class="caja-detalle"><span class="dato-marca">MARCA: PON MARCA</span><h3>PRODUCTO 2</h3><p>PON DETALLE DEL PRODUCTO 2.</p><div class="caja-precios"><span class="precio-normal">Normal: S/ 000.00</span><span class="precio-oferta">Oferta: S/ 000.00</span></div></div>
+                    </article>
+
+                    <article class="tarjeta-horizontal">
+                        <div class="caja-foto"><span class="etiqueta-oferta">-15%</span><img src="img/prod3.jpg" alt="PON FOTO 3 AQUÍ"><span class="texto-hover-foto">03. VER DETALLE</span></div>
+                        <div class="caja-detalle"><span class="dato-marca">MARCA: PON MARCA</span><h3>PRODUCTO 3</h3><p>PON DETALLE DEL PRODUCTO 3.</p><div class="caja-precios"><span class="precio-normal">Normal: S/ 000.00</span><span class="precio-oferta">Oferta: S/ 000.00</span></div></div>
+                    </article>
+
+                    <article class="tarjeta-horizontal">
+                        <div class="caja-foto"><span class="etiqueta-oferta">-15%</span><img src="img/prod4.jpg" alt="PON FOTO 4 AQUÍ"><span class="texto-hover-foto">04. VER DETALLE</span></div>
+                        <div class="caja-detalle"><span class="dato-marca">MARCA: PON MARCA</span><h3>PRODUCTO 4</h3><p>PON DETALLE DEL PRODUCTO 4.</p><div class="caja-precios"><span class="precio-normal">Normal: S/ 000.00</span><span class="precio-oferta">Oferta: S/ 000.00</span></div></div>
+                    </article>
+
+                    <article class="tarjeta-horizontal">
+                        <div class="caja-foto"><span class="etiqueta-oferta">-15%</span><img src="img/prod5.jpg" alt="PON FOTO 5 AQUÍ"><span class="texto-hover-foto">05. VER DETALLE</span></div>
+                        <div class="caja-detalle"><span class="dato-marca">MARCA: PON MARCA</span><h3>PRODUCTO 5</h3><p>PON DETALLE DEL PRODUCTO 5.</p><div class="caja-precios"><span class="precio-normal">Normal: S/ 000.00</span><span class="precio-oferta">Oferta: S/ 000.00</span></div></div>
+                    </article>
+
+                    <article class="tarjeta-horizontal">
+                        <div class="caja-foto"><span class="etiqueta-oferta">-15%</span><img src="img/prod6.jpg" alt="PON FOTO 6 AQUÍ"><span class="texto-hover-foto">06. VER DETALLE</span></div>
+                        <div class="caja-detalle"><span class="dato-marca">MARCA: PON MARCA</span><h3>PRODUCTO 6</h3><p>PON DETALLE DEL PRODUCTO 6.</p><div class="caja-precios"><span class="precio-normal">Normal: S/ 000.00</span><span class="precio-oferta">Oferta: S/ 000.00</span></div></div>
+                    </article>
+
+                    <article class="tarjeta-horizontal">
+                        <div class="caja-foto"><span class="etiqueta-oferta">-15%</span><img src="img/prod7.jpg" alt="PON FOTO 7 AQUÍ"><span class="texto-hover-foto">07. VER DETALLE</span></div>
+                        <div class="caja-detalle"><span class="dato-marca">MARCA: PON MARCA</span><h3>PRODUCTO 7</h3><p>PON DETALLE DEL PRODUCTO 7.</p><div class="caja-precios"><span class="precio-normal">Normal: S/ 000.00</span><span class="precio-oferta">Oferta: S/ 000.00</span></div></div>
+                    </article>
+
+                    <article class="tarjeta-horizontal">
+                        <div class="caja-foto"><span class="etiqueta-oferta">-15%</span><img src="img/prod8.jpg" alt="PON FOTO 8 AQUÍ"><span class="texto-hover-foto">08. VER DETALLE</span></div>
+                        <div class="caja-detalle"><span class="dato-marca">MARCA: PON MARCA</span><h3>PRODUCTO 8</h3><p>PON DETALLE DEL PRODUCTO 8.</p><div class="caja-precios"><span class="precio-normal">Normal: S/ 000.00</span><span class="precio-oferta">Oferta: S/ 000.00</span></div></div>
+                    </article>
+					
+					<article class="tarjeta-horizontal">
+                        <div class="caja-foto"><span class="etiqueta-oferta">-15%</span><img src="img/prod9.jpg" alt="PON FOTO 9 AQUÍ"><span class="texto-hover-foto">09. VER DETALLE</span></div>
+                        <div class="caja-detalle"><span class="dato-marca">MARCA: PON MARCA</span><h3>PRODUCTO 9</h3><p>PON DETALLE DEL PRODUCTO 9.</p><div class="caja-precios"><span class="precio-normal">Normal: S/ 000.00</span><span class="precio-oferta">Oferta: S/ 000.00</span></div></div>
+                    </article>
+
+                    <article class="tarjeta-horizontal">
+                        <div class="caja-foto"><span class="etiqueta-oferta">-15%</span><img src="img/prod10.jpg" alt="PON FOTO 10 AQUÍ"><span class="texto-hover-foto">10. VER DETALLE</span></div>
+                        <div class="caja-detalle"><span class="dato-marca">MARCA: PON MARCA</span><h3>PRODUCTO 10</h3><p>PON DETALLE DEL PRODUCTO 10.</p><div class="caja-precios"><span class="precio-normal">Normal: S/ 000.00</span><span class="precio-oferta">Oferta: S/ 000.00</span></div></div>
+                    </article>
+
+                    <article class="tarjeta-horizontal">
+                        <div class="caja-foto"><span class="etiqueta-oferta">-15%</span><img src="img/prod11.jpg" alt="PON FOTO 11 AQUÍ"><span class="texto-hover-foto">11. VER DETALLE</span></div>
+                        <div class="caja-detalle"><span class="dato-marca">MARCA: PON MARCA</span><h3>PRODUCTO 11</h3><p>PON DETALLE DEL PRODUCTO 11.</p><div class="caja-precios"><span class="precio-normal">Normal: S/ 000.00</span><span class="precio-oferta">Oferta: S/ 000.00</span></div></div>
+                    </article>
+
+                    <article class="tarjeta-horizontal">
+                        <div class="caja-foto"><span class="etiqueta-oferta">-15%</span><img src="img/prod12.jpg" alt="PON FOTO 12 AQUÍ"><span class="texto-hover-foto">12. VER DETALLE</span></div>
+                        <div class="caja-detalle"><span class="dato-marca">MARCA: PON MARCA</span><h3>PRODUCTO 12</h3><p>PON DETALLE DEL PRODUCTO 12.</p><div class="caja-precios"><span class="precio-normal">Normal: S/ 000.00</span><span class="precio-oferta">Oferta: S/ 000.00</span></div></div>
+                    </article>
+
+                    <article class="tarjeta-horizontal">
+                        <div class="caja-foto"><span class="etiqueta-oferta">-15%</span><img src="img/prod13.jpg" alt="PON FOTO 13 AQUÍ"><span class="texto-hover-foto">13. VER DETALLE</span></div>
+                        <div class="caja-detalle"><span class="dato-marca">MARCA: PON MARCA</span><h3>PRODUCTO 13</h3><p>PON DETALLE DEL PRODUCTO 13.</p><div class="caja-precios"><span class="precio-normal">Normal: S/ 000.00</span><span class="precio-oferta">Oferta: S/ 000.00</span></div></div>
+                    </article>
+
+                    <article class="tarjeta-horizontal">
+                        <div class="caja-foto"><span class="etiqueta-oferta">-15%</span><img src="img/prod14.jpg" alt="PON FOTO 14 AQUÍ"><span class="texto-hover-foto">14. VER DETALLE</span></div>
+                        <div class="caja-detalle"><span class="dato-marca">MARCA: PON MARCA</span><h3>PRODUCTO 14</h3><p>PON DETALLE DEL PRODUCTO 14.</p><div class="caja-precios"><span class="precio-normal">Normal: S/ 000.00</span><span class="precio-oferta">Oferta: S/ 000.00</span></div></div>
+                    </article>
+
+                    <article class="tarjeta-horizontal">
+                        <div class="caja-foto"><span class="etiqueta-oferta">-15%</span><img src="img/prod15.jpg" alt="PON FOTO 15 AQUÍ"><span class="texto-hover-foto">15. VER DETALLE</span></div>
+                        <div class="caja-detalle"><span class="dato-marca">MARCA: PON MARCA</span><h3>PRODUCTO 15</h3><p>PON DETALLE DEL PRODUCTO 15.</p><div class="caja-precios"><span class="precio-normal">Normal: S/ 000.00</span><span class="precio-oferta">Oferta: S/ 000.00</span></div></div>
+                    </article>
+
+                </div>
+            </section>
+
+            <!-- CIERRE FINAL: CONFIANZA, WHATSAPP Y PARTÍCULA 3D -->
+            <section class="cierre-fiestas">
+                <div class="texto-cierre-especial">
+                    <h3>¡Gracias por confiar en Gonza Importaciones!</h3>
+                    <p class="saludo-fiestas">Les deseamos unas muy Felices Fiestas llenas de unión, prosperidad y grandes logros para este nuevo año.</p>
+                    
+                    <div class="fila-whatsapp-3d">
+                        <a href="https://wa.me" target="_blank" class="caja-whatsapp">
+                            <svg class="icono-wsp" viewBox="0 0 32 32" fill="currentColor">
+                                <path d="M16.004 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.256.59 4.46 1.71 6.4L3.2 28.8l6.58-1.724a12.74 12.74 0 0 0 6.224 1.624h.006c7.058 0 12.796-5.74 12.796-12.8 0-3.42-1.332-6.636-3.75-9.054A12.716 12.716 0 0 0 16.004 3.2zm0 23.35h-.004a10.62 10.62 0 0 1-5.414-1.482l-.388-.23-3.904 1.024 1.042-3.806-.252-.402a10.606 10.606 0 0 1-1.628-5.654c0-5.864 4.772-10.636 10.642-10.636 2.842 0 5.512 1.108 7.52 3.118a10.568 10.568 0 0 1 3.114 7.522c0 5.866-4.772 10.636-10.634 10.636zm5.834-7.966c-.32-.16-1.892-.934-2.186-1.04-.292-.106-.506-.16-.72.16-.212.32-.824 1.04-1.01 1.254-.186.212-.372.24-.692.08-.32-.16-1.35-.498-2.572-1.588-.95-.848-1.592-1.896-1.778-2.216-.186-.32-.02-.492.14-.652.144-.144.32-.374.48-.56.16-.186.212-.32.32-.534.106-.212.054-.4-.026-.56-.08-.16-.72-1.734-.986-2.374-.26-.624-.524-.54-.72-.55l-.614-.01c-.212 0-.56.08-.852.4-.294.32-1.12 1.094-1.12 2.668s1.146 3.094 1.306 3.308c.16.212 2.256 3.444 5.464 4.83.764.33 1.36.526 1.824.674.766.244 1.464.21 2.016.126.616-.092 1.892-.774 2.158-1.52.266-.748.266-1.388.186-1.52-.08-.134-.292-.214-.612-.374z"/>
+                            </svg>
+                            <div class="datos-pedidos">
+                                <span class="etiqueta-pedidos">PEDIDOS DIRECTOS</span>
+                                <span class="numero-pedidos">938 473 146</span>
+                            </div>
+                        </a>
+
+                        <div class="escena-3d" title="Gonza Importaciones 3D">
+                            <div class="particula-3d">
+                                <div class="anillo-3d anillo-1"></div>
+                                <div class="anillo-3d anillo-2"></div>
+                                <div class="anillo-3d anillo-3"></div>
+                                <div class="nucleo-3d"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p class="texto-footer">FELICES 2027 PERÚ...</p>
+    </footer>
+
+</body>
+</html>                                        
