@@ -539,6 +539,721 @@ nav ul {
 
 
 
+/* =========================================
+   SECCIÓN INFORMACIÓN
+   ========================================= */
+
+.info-pagina {
+    width: 100%;
+    max-width: 1050px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.info-portada {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto 50px;
+}
+
+.info-portada h1 {
+    font-size: clamp(1.8rem, 3vw, 2.8rem);
+    line-height: 1.25;
+    overflow-wrap: break-word;
+}
+
+.info-seccion {
+    width: 100%;
+    margin: 55px auto;
+    text-align: center;
+}
+
+.info-seccion h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(1.3rem, 2.5vw, 1.9rem);
+    font-style: normal;
+    margin-bottom: 25px;
+}
+
+.info-grid-dos,
+.info-grid-tres {
+    display: grid;
+    gap: 20px;
+}
+
+.info-grid-dos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.info-grid-tres {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.info-tarjeta {
+    padding: 30px 25px;
+    border-radius: 16px;
+    background: linear-gradient(
+        145deg,
+        rgba(15,23,42,.96),
+        rgba(30,27,75,.92)
+    );
+    border: 1px solid rgba(56,189,248,.4);
+    box-shadow: 0 8px 25px rgba(0,0,0,.35);
+    transition: transform .3s, box-shadow .3s;
+}
+
+.info-tarjeta:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(56,189,248,.25);
+}
+
+.info-tarjeta h3 {
+    font-family: 'Cinzel', serif;
+    color: #38bdf8;
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+.info-tarjeta p,
+.info-frase {
+    color: #cbd5e1;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.info-tarjeta strong {
+    display: block;
+    margin-top: 20px;
+    color: #fbbf24;
+}
+
+.info-botones {
+    margin-top: 30px;
+}
+
+.info-contacto {
+    width: 100%;
+    max-width: 850px;
+}
+
+.info-whatsapp {
+    display: inline-flex;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.info-qr {
+    margin-top: 35px;
+}
+
+.info-qr h3 {
+    font-family: 'Orbitron', sans-serif;
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+.info-qr img {
+    display: block;
+    margin: 20px auto;
+    padding: 12px;
+    background: #ffffff;
+    border: 2px solid #38bdf8;
+    border-radius: 15px;
+    box-shadow: 0 0 25px rgba(56,189,248,.4);
+}
+
+.info-final strong {
+    color: #fbbf24;
+    font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+    .info-grid-dos,
+    .info-grid-tres {
+        grid-template-columns: 1fr;
+    }
+
+    .info-tarjeta {
+        padding: 25px 20px;
+    }
+}
+
+
+
+/* =========================================
+   RESERVAS - GONZA IMPORTACIONES
+   ========================================= */
+
+/* CONTENEDOR */
+
+.reserva-pagina {
+    width: 100%;
+    max-width: 1050px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* PORTADA */
+
+.reserva-portada {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto 40px;
+}
+
+.reserva-portada h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    font-style: normal;
+    line-height: 1.3;
+}
+
+.reserva-portada h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+    font-style: italic;
+}
+
+/* TEXTO EN FORMA DE OLA */
+
+.reserva-ola {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 20px auto 30px;
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    color: #e9d5ff;
+    line-height: 1.5;
+}
+
+.reserva-ola span {
+    display: inline-block;
+    animation: reservaOla 2.5s ease-in-out infinite;
+    animation-delay: calc(var(--i) * 0.07s);
+    text-shadow: 0 0 15px rgba(192,132,252,.6);
+}
+
+@keyframes reservaOla {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+/* HOJA Y LÁPIZ ANIMADOS */
+
+.reserva-animacion {
+    margin: 35px auto 65px;
+    text-align: center;
+}
+
+.reserva-escena {
+    position: relative;
+    width: 240px;
+    height: 250px;
+    margin: 0 auto;
+}
+
+.reserva-hoja {
+    position: absolute;
+    left: 25px;
+    top: 15px;
+    width: 175px;
+    height: 215px;
+    padding: 22px 15px;
+    border-radius: 10px;
+    background: #f8fafc;
+    border: 3px solid #38bdf8;
+    box-shadow: 0 0 30px rgba(56,189,248,.45);
+    animation: reservaHoja 5s ease-in-out infinite;
+}
+
+.reserva-hoja-titulo {
+    font-family: 'Cinzel', serif;
+    font-size: 1rem;
+    font-weight: 800;
+    color: #0f172a;
+    margin-bottom: 25px;
+}
+
+.reserva-linea {
+    width: 100%;
+    height: 3px;
+    background: #94a3b8;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+.reserva-linea-corta {
+    width: 65%;
+}
+
+.reserva-check {
+    font-size: 2rem;
+    color: #16a34a;
+    font-weight: 900;
+}
+
+.reserva-lapiz {
+    position: absolute;
+    right: 5px;
+    bottom: 35px;
+    font-size: 5rem;
+    color: #fbbf24;
+    transform: rotate(-25deg);
+    text-shadow: 0 0 18px rgba(251,191,36,.5);
+    animation: reservaLapiz 5s ease-in-out infinite;
+}
+
+@keyframes reservaHoja {
+    0%, 10% {
+        opacity: 0;
+        transform: translateY(20px) scale(.85);
+    }
+    25%, 75% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+    90%, 100% {
+        opacity: 0;
+        transform: translateY(-15px) scale(.9);
+    }
+}
+
+@keyframes reservaLapiz {
+    0%, 10% {
+        opacity: 0;
+        transform: translate(25px, 20px) rotate(-25deg);
+    }
+    30%, 65% {
+        opacity: 1;
+        transform: translate(-10px, -10px) rotate(-15deg);
+    }
+    90%, 100% {
+        opacity: 0;
+        transform: translate(20px, -20px) rotate(-25deg);
+    }
+}
+
+.reserva-frase {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(1.8rem, 3vw, 2.7rem);
+    color: #e9d5ff;
+    margin-top: 20px;
+    line-height: 1.5;
+}
+
+/* SECCIONES */
+
+.reserva-seccion {
+    width: 100%;
+    margin: 60px auto;
+    text-align: center;
+}
+
+.reserva-seccion h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(1.3rem, 2.5vw, 1.9rem);
+    font-style: normal;
+    color: #38bdf8;
+    margin-bottom: 25px;
+}
+
+/* TARJETAS */
+
+.reserva-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.reserva-tarjeta {
+    padding: 30px 25px;
+    border-radius: 16px;
+    background: linear-gradient(
+        145deg,
+        rgba(15,23,42,.96),
+        rgba(30,27,75,.92)
+    );
+    border: 1px solid rgba(56,189,248,.4);
+    box-shadow: 0 8px 25px rgba(0,0,0,.35);
+    transition: transform .3s, box-shadow .3s;
+}
+
+.reserva-tarjeta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(56,189,248,.25);
+}
+
+.reserva-numero {
+    display: block;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+.reserva-tarjeta h3 {
+    font-family: 'Cinzel', serif;
+    color: #fbbf24;
+    margin-bottom: 15px;
+}
+
+.reserva-tarjeta p {
+    color: #cbd5e1;
+    line-height: 1.8;
+}
+
+/* FORMULARIO */
+
+.reserva-subtexto {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    color: #cbd5e1;
+    line-height: 1.8;
+}
+
+.reserva-formulario-caja {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 35px;
+    border-radius: 20px;
+    background: linear-gradient(
+        145deg,
+        rgba(15,23,42,.97),
+        rgba(49,16,82,.88)
+    );
+    border: 2px solid rgba(192,132,252,.5);
+    box-shadow: 0 0 35px rgba(168,85,247,.2);
+}
+
+.reserva-campo {
+    margin-bottom: 22px;
+    text-align: left;
+}
+
+.reserva-campo label {
+    display: block;
+    margin-bottom: 10px;
+    color: #bae6fd;
+    font-size: .85rem;
+    font-weight: 800;
+    letter-spacing: .7px;
+}
+
+.reserva-campo input,
+.reserva-campo textarea {
+    display: block;
+    width: 100%;
+    padding: 14px 16px;
+    border-radius: 10px;
+    border: 1px solid rgba(56,189,248,.45);
+    background: rgba(5,8,20,.85);
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    font-size: .95rem;
+    outline: none;
+    transition: border-color .3s, box-shadow .3s;
+}
+
+.reserva-campo input:focus,
+.reserva-campo textarea:focus {
+    border-color: #38bdf8;
+    box-shadow: 0 0 15px rgba(56,189,248,.25);
+}
+
+.reserva-campo textarea {
+    resize: vertical;
+    min-height: 110px;
+}
+
+.reserva-enviar {
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.reserva-aviso {
+    margin-top: 20px;
+    color: #94a3b8;
+    font-size: .8rem;
+    line-height: 1.7;
+}
+
+/* CONTACTO */
+
+.reserva-contacto {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.reserva-whatsapp {
+    display: inline-flex;
+    justify-content: center;
+    margin: 20px auto 0;
+}
+
+/* MÓVILES */
+
+@media (max-width: 768px) {
+    .reserva-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .reserva-formulario-caja {
+        padding: 25px 18px;
+    }
+
+    .reserva-ola {
+        font-size: 2rem;
+    }
+
+    .reserva-portada h1 {
+        font-size: 1.9rem;
+    }
+}
+
+/* ACCESIBILIDAD */
+
+@media (prefers-reduced-motion: reduce) {
+    .reserva-ola span,
+    .reserva-hoja,
+    .reserva-lapiz {
+        animation: none !important;
+        opacity: 1;
+    }
+}
+
+
+
+
+
+---
+
+### 2. Código CSS profesional para agregar al final de estilos.css
+Pega este bloque al final de tu archivo *estilos.css*. Este CSS reutiliza automáticamente tus clases .reserva-grid, .reserva-tarjeta, .cierre-fiestas, .caja-whatsapp y .escena-3d que ya tienes escritas, y añade únicamente el diseño del podio de premios con iconos vectoriales elegantes:
+
+```css
+/* =========================================================
+   PREMIOS - GONZA IMPORTACIONES (ESTILO PROFESIONAL)
+   ========================================================= */
+.premios-pagina {
+    width: 100%;
+    max-width: 1050px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.premios-portada {
+    max-width: 880px;
+    margin: 0 auto 45px;
+}
+
+.premios-portada h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-style: normal;
+    font-size: clamp(2rem, 3.8vw, 3.1rem);
+    letter-spacing: 1px;
+}
+
+.premios-portada h2 {
+    font-family: 'Cinzel', serif;
+    font-style: normal;
+    font-size: clamp(1.05rem, 2.1vw, 1.45rem);
+    color: #bae6fd;
+    margin-bottom: 14px;
+}
+
+.premios-firma-cursiva {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(1.8rem, 3.2vw, 2.6rem);
+    color: #e9d5ff;
+    text-shadow: 0 0 15px rgba(192, 132, 252, 0.55);
+}
+
+.premios-seccion {
+    width: 100%;
+    margin: 55px auto;
+}
+
+.premios-titulo-seccion {
+    font-family: 'Orbitron', sans-serif;
+    font-style: normal;
+    font-size: clamp(1.3rem, 2.5vw, 1.85rem);
+    color: #38bdf8;
+    margin-bottom: 30px;
+}
+
+/* Podio de 3 tarjetas */
+.premios-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    align-items: stretch;
+    padding: 0 15px;
+}
+
+.premio-tarjeta {
+    position: relative;
+    padding: 36px 24px 30px;
+    border-radius: 18px;
+    background: linear-gradient(155deg, rgba(15, 23, 42, 0.96), rgba(30, 27, 75, 0.92));
+    border: 1.5px solid rgba(56, 189, 248, 0.4);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.55);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+}
+
+.premio-tarjeta:hover {
+    transform: translateY(-8px);
+}
+
+/* Primer puesto elevado y con marco dorado */
+.premio-oro {
+    border: 2px solid #fbbf24;
+    background: linear-gradient(155deg, rgba(23, 21, 59, 0.98), rgba(59, 20, 92, 0.92));
+    box-shadow: 0 0 35px rgba(251, 191, 36, 0.25);
+    transform: translateY(-10px);
+}
+
+.premio-oro:hover {
+    transform: translateY(-16px);
+    box-shadow: 0 14px 40px rgba(251, 191, 36, 0.45);
+}
+
+.premio-plata:hover {
+    border-color: #38bdf8;
+    box-shadow: 0 12px 32px rgba(56, 189, 248, 0.35);
+}
+
+.premio-bronce:hover {
+    border-color: #c084fc;
+    box-shadow: 0 12px 32px rgba(192, 132, 252, 0.35);
+}
+
+.premio-cinta {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    padding: 6px 16px;
+    border-radius: 50px;
+    background: rgba(56, 189, 248, 0.15);
+    border: 1px solid rgba(56, 189, 248, 0.5);
+    color: #bae6fd;
+    margin-bottom: 22px;
+}
+
+.premio-oro .premio-cinta {
+    background: linear-gradient(90deg, #f59e0b, #fbbf24);
+    border-color: #fef08a;
+    color: #050814;
+}
+
+.premio-insignia {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    background: rgba(56, 189, 248, 0.1);
+    border: 1.5px solid rgba(56, 189, 248, 0.45);
+    color: #38bdf8;
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.2);
+}
+
+.premio-oro .premio-insignia {
+    background: rgba(251, 191, 36, 0.14);
+    border-color: #fbbf24;
+    color: #fbbf24;
+    box-shadow: 0 0 25px rgba(251, 191, 36, 0.35);
+}
+
+.premio-bronce .premio-insignia {
+    background: rgba(192, 132, 252, 0.12);
+    border-color: #c084fc;
+    color: #e879f9;
+}
+
+.premio-insignia svg {
+    width: 34px;
+    height: 34px;
+}
+
+.premio-tarjeta h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.12rem;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 12px;
+    line-height: 1.35;
+}
+
+.premio-oro h3 {
+    color: #fbbf24;
+}
+
+.premio-tarjeta p {
+    color: #cbd5e1;
+    font-size: 0.88rem;
+    line-height: 1.65;
+    margin-bottom: 22px;
+    flex: 1;
+}
+
+.premio-pie-tarjeta {
+    width: 100%;
+    padding-top: 14px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.premio-etiqueta-valor {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    color: #38bdf8;
+}
+
+.premio-oro .premio-etiqueta-valor {
+    color: #fbbf24;
+}
+
+.premios-acciones {
+    margin-top: 35px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+    .premios-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .premio-oro {
+        order: -1;
+        transform: none;
+    }
+
+    .premio-oro:hover {
+        transform: translateY(-6px);
+    }
+}
+
+
+
+
+
 /* ANIMACIÓN UNIVERSAL DE ABAJO HACIA ARRIBA */
 @keyframes subirSuave {
     from {
