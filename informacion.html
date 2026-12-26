@@ -1,41 +1,369 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Importaciones y Distribuciones - Grupo C y B Asociados</title>
-    
-    <!-- Fuentes de Google para la firma y las letras modernas -->
-    <link rel="preconnect" href="https://googleapis.com">
-    <link rel="preconnect" href="https://gstatic.com" crossorigin>
-    <link href="https://googleapis.com" rel="stylesheet">
-    
-    <!-- Conexión a tu archivo CSS externo -->
+
+    <title>Información - Gonza Importaciones y Distribuciones</title>
+
+    <!-- TIPOGRAFÍAS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Orbitron:wght@500;700;800&family=Cinzel:wght@600;700&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+
+    <!-- ÚNICO CSS DE TU WEB -->
     <link rel="stylesheet" href="estilos.css">
 </head>
+
 <body>
 
+    <!-- ENCABEZADO ORIGINAL -->
     <header>
-      
+
+        <a href="index.html" class="logo-firma">
+            <img src="videos/beto.gif" alt="Felipe Gonzales">
+        </a>
+
         <nav>
             <ul>
-                <li><a href="index.html" class="activo">Inicio</a></li>
-                <li><a href="informacion.html">Información</a></li>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="informacion.html" class="activo">Información</a></li>
                 <li><a href="catalogo.html">Catálogo</a></li>
                 <li><a href="reservas.html">Reservas</a></li>
                 <li><a href="premios.html">Premios</a></li>
             </ul>
         </nav>
+
     </header>
 
-    <main class="hero-cuadricula">
-        <div class="contenido-central">
-           
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="hero-cuadricula fondo-desenfocado">
+
+        <!-- FONDO Y PARTÍCULAS -->
+        <div class="capa-blur"></div>
+
+        <div class="particulas-catalogo" aria-hidden="true">
+            <span></span><span></span><span></span>
+            <span></span><span></span><span></span>
         </div>
+
+
+        <!-- CONTENEDOR PRINCIPAL -->
+        <div class="contenido-catalogo info-pagina">
+
+            <!-- PRESENTACIÓN -->
+            <section class="contenido-central info-portada">
+
+                <div class="etiqueta-superior">
+                    ✦ CONOCE EL MUNDO GONZA ✦
+                </div>
+
+                <h1>GONZA IMPORTACIONES Y DISTRIBUCIONES</h1>
+
+                <h2>INNOVACIÓN · CONFIANZA · OPORTUNIDADES</h2>
+
+                <p class="descripcion">
+                    Descubre una propuesta comercial donde la tecnología,
+                    los electrodomésticos y los accesorios se encuentran
+                    para ofrecerte nuevas posibilidades.
+                </p>
+
+                <div class="grupo-botones">
+                    <a href="catalogo.html" class="btn-degradado">
+                        EXPLORAR CATÁLOGO
+                    </a>
+
+                    <a href="#nosotros" class="btn-degradado">
+                        CONÓCENOS
+                    </a>
+                </div>
+
+            </section>
+
+
+            <!-- QUIÉNES SOMOS -->
+            <section id="nosotros" class="info-seccion">
+
+                <div class="etiqueta-superior">
+                    NUESTRA IDENTIDAD
+                </div>
+
+                <h2>¿QUIÉNES SOMOS?</h2>
+
+                <article class="info-tarjeta">
+
+                    <h3>UNA EXPERIENCIA COMERCIAL DIFERENTE</h3>
+
+                    <p>
+                        Gonza Importaciones y Distribuciones reúne
+                        productos tecnológicos, electrónicos,
+                        electrodomésticos y accesorios para
+                        diferentes necesidades.
+                    </p>
+
+                    <p>
+                        Nuestro propósito es acercarte alternativas
+                        interesantes mediante un catálogo moderno,
+                        organizado y fácil de explorar.
+                    </p>
+
+                    <strong>
+                        ¡TU PRÓXIMA GRAN ELECCIÓN ESTÁ AQUÍ!
+                    </strong>
+
+                </article>
+
+            </section>
+
+
+            <!-- MISIÓN Y VISIÓN -->
+            <section class="info-seccion">
+
+                <div class="info-grid-dos">
+
+                    <article class="info-tarjeta">
+
+                        <h3>✦ NUESTRA MISIÓN</h3>
+
+                        <p>
+                            Acercar productos variados a nuestros
+                            clientes mediante información clara,
+                            atención cercana y una experiencia
+                            comercial moderna.
+                        </p>
+
+                    </article>
+
+                    <article class="info-tarjeta">
+
+                        <h3>✦ NUESTRA VISIÓN</h3>
+
+                        <p>
+                            Seguir creciendo como una alternativa
+                            comercial reconocida por su innovación,
+                            variedad y compromiso con la mejora continua.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- VALORES -->
+            <section class="info-seccion">
+
+                <div class="etiqueta-superior">
+                    LO QUE NOS INSPIRA
+                </div>
+
+                <h2>NUESTROS VALORES</h2>
+
+                <div class="info-grid-tres">
+
+                    <article class="info-tarjeta">
+                        <h3>✦ CONFIANZA</h3>
+                        <p>Comunicación transparente y cercana.</p>
+                    </article>
+
+                    <article class="info-tarjeta">
+                        <h3>◆ COMPROMISO</h3>
+                        <p>Atención clara y responsable.</p>
+                    </article>
+
+                    <article class="info-tarjeta">
+                        <h3>✧ INNOVACIÓN</h3>
+                        <p>Nuevas ideas y oportunidades.</p>
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- PRODUCTOS -->
+            <section class="info-seccion">
+
+                <div class="etiqueta-superior">
+                    NUESTROS PRODUCTOS
+                </div>
+
+                <h2>UN MUNDO DE POSIBILIDADES</h2>
+
+                <div class="info-grid-dos">
+
+                    <article class="info-tarjeta">
+                        <h3>📱 TECNOLOGÍA</h3>
+                        <p>Celulares, relojes inteligentes y accesorios.</p>
+                    </article>
+
+                    <article class="info-tarjeta">
+                        <h3>🎧 AUDIO</h3>
+                        <p>Audífonos, micrófonos y equipos de sonido.</p>
+                    </article>
+
+                    <article class="info-tarjeta">
+                        <h3>📷 FOTOGRAFÍA</h3>
+                        <p>Cámaras y equipos audiovisuales.</p>
+                    </article>
+
+                    <article class="info-tarjeta">
+                        <h3>🏠 HOGAR</h3>
+                        <p>Electrodomésticos y artículos para tu comodidad.</p>
+                    </article>
+
+                </div>
+
+                <div class="grupo-botones info-botones">
+                    <a href="catalogo.html" class="btn-degradado">
+                        VER CATÁLOGO
+                    </a>
+                </div>
+
+            </section>
+
+
+            <!-- CÓMO REALIZAR UNA COMPRA -->
+            <section class="info-seccion">
+
+                <div class="etiqueta-superior">
+                    TU EXPERIENCIA DE COMPRA
+                </div>
+
+                <h2>ELIGE, CONSULTA Y RESERVA</h2>
+
+                <p class="info-frase">
+                    Tu próximo producto favorito está a unos pasos.
+                </p>
+
+                <div class="info-grid-tres">
+
+                    <article class="info-tarjeta">
+                        <h3>01 · EXPLORA</h3>
+                        <p>Descubre nuestros productos.</p>
+                    </article>
+
+                    <article class="info-tarjeta">
+                        <h3>02 · CONSULTA</h3>
+                        <p>Solicita precios y disponibilidad.</p>
+                    </article>
+
+                    <article class="info-tarjeta">
+                        <h3>03 · RESERVA</h3>
+                        <p>Continúa tu solicitud de reserva.</p>
+                    </article>
+
+                </div>
+
+                <div class="grupo-botones info-botones">
+
+                    <a href="reservas.html" class="btn-degradado">
+                        HACER RESERVA
+                    </a>
+
+                </div>
+
+            </section>
+
+
+            <!-- WHATSAPP Y CÓDIGO QR -->
+            <section class="info-seccion">
+
+                <div class="cierre-fiestas info-contacto">
+
+                    <div class="etiqueta-superior">
+                        ATENCIÓN Y CONSULTAS
+                    </div>
+
+                    <h2>¡ESTAMOS A UN MENSAJE DE DISTANCIA!</h2>
+
+                    <p class="info-frase">
+                        «Las grandes oportunidades comienzan
+                        con una conversación».
+                    </p>
+
+                    <p>
+                        Consulta nuestros productos,
+                        precios y disponibilidad.
+                    </p>
+
+                    <div class="grupo-botones info-botones">
+
+                        <a
+                            href="https://wa.me/51938473146"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="caja-whatsapp info-whatsapp"
+                        >
+                            WHATSAPP: 938 473 146
+                        </a>
+
+                    </div>
+
+
+                    <!-- QR DE WHATSAPP -->
+                    <div class="info-qr">
+
+                        <h3>ESCANEA Y CONECTA</h3>
+
+                        <p>
+                            Escanea el código QR con tu móvil
+                            para comunicarte directamente.
+                        </p>
+
+                        <a
+                            href="https://wa.me/51938473146"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Abrir WhatsApp"
+                        >
+
+                            <img
+                                src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&amp;data=https%3A%2F%2Fwa.me%2F51938473146"
+                                alt="Código QR de WhatsApp"
+                                width="220"
+                                height="220"
+                            >
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- MENSAJE FINAL -->
+            <section class="info-seccion info-final">
+
+                <h2>¡GRACIAS POR CONFIAR EN NOSOTROS!</h2>
+
+                <p class="info-frase">
+                    «Seguimos creciendo para acercarte
+                    nuevas oportunidades».
+                </p>
+
+                <strong>
+                    GONZA IMPORTACIONES Y DISTRIBUCIONES
+                </strong>
+
+            </section>
+
+        </div>
+
     </main>
 
+
+    <!-- PIE DE PÁGINA ORIGINAL -->
     <footer>
-       
+        <p class="texto-footer">
+            FELICES 2027 PERÚ...
+        </p>
     </footer>
 
 </body>
