@@ -1,42 +1,390 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Importaciones y Distribuciones - Grupo C y B Asociados</title>
-    
-    <!-- Fuentes de Google para la firma y las letras modernas -->
-    <link rel="preconnect" href="https://googleapis.com">
-    <link rel="preconnect" href="https://gstatic.com" crossorigin>
-    <link href="https://googleapis.com" rel="stylesheet">
-    
-    <!-- Conexión a tu archivo CSS externo -->
+
+    <title>Reservas | Gonza Importaciones y Distribuciones</title>
+
+    <!-- TIPOGRAFÍAS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;1,500;1,600&family=Orbitron:wght@500;700;800&family=Cinzel:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- ÚNICO CSS DE TU WEB -->
     <link rel="stylesheet" href="estilos.css">
+
 </head>
+
 <body>
 
+    <!-- ENCABEZADO ORIGINAL -->
     <header>
-      
-        <nav>
+
+        <a href="index.html" class="logo-firma">
+            <img src="videos/beto.gif" alt="Felipe Gonzales">
+        </a>
+
+        <nav aria-label="Menú principal">
             <ul>
-                <li><a href="index.html" class="activo">Inicio</a></li>
+                <li><a href="index.html">Inicio</a></li>
                 <li><a href="informacion.html">Información</a></li>
                 <li><a href="catalogo.html">Catálogo</a></li>
-                <li><a href="reservas.html">Reservas</a></li>
+                <li><a href="reservas.html" class="activo">Reservas</a></li>
                 <li><a href="premios.html">Premios</a></li>
             </ul>
         </nav>
+
     </header>
 
-    <main class="hero-cuadricula">
-        <div class="contenido-central">
-           
+
+    <!-- FONDO ORIGINAL CON CUADRÍCULA -->
+    <main class="hero-cuadricula fondo-desenfocado">
+
+        <div class="capa-blur"></div>
+
+        <div class="particulas-catalogo" aria-hidden="true">
+            <span></span><span></span><span></span>
+            <span></span><span></span><span></span>
         </div>
+
+
+        <!-- CONTENEDOR PRINCIPAL -->
+        <div class="contenido-catalogo reserva-pagina">
+
+            <!-- PRESENTACIÓN -->
+            <section class="contenido-central reserva-portada">
+
+                <div class="etiqueta-superior">
+                    ✦ TU PRÓXIMA COMPRA COMIENZA AQUÍ ✦
+                </div>
+
+                <h1>RESERVA TU PRODUCTO</h1>
+
+                <h2>GONZA IMPORTACIONES Y DISTRIBUCIONES</h2>
+
+                <!-- TEXTO ANIMADO COMO OLA -->
+                <p class="reserva-ola" aria-label="Tu elección, nuestra prioridad">
+                    <span aria-hidden="true" style="--i:0">T</span>
+                    <span aria-hidden="true" style="--i:1">u</span>
+                    <span aria-hidden="true" style="--i:2">&nbsp;</span>
+                    <span aria-hidden="true" style="--i:3">e</span>
+                    <span aria-hidden="true" style="--i:4">l</span>
+                    <span aria-hidden="true" style="--i:5">e</span>
+                    <span aria-hidden="true" style="--i:6">c</span>
+                    <span aria-hidden="true" style="--i:7">c</span>
+                    <span aria-hidden="true" style="--i:8">i</span>
+                    <span aria-hidden="true" style="--i:9">ó</span>
+                    <span aria-hidden="true" style="--i:10">n</span>
+                    <span aria-hidden="true" style="--i:11">,</span>
+                    <span aria-hidden="true" style="--i:12">&nbsp;</span>
+                    <span aria-hidden="true" style="--i:13">n</span>
+                    <span aria-hidden="true" style="--i:14">u</span>
+                    <span aria-hidden="true" style="--i:15">e</span>
+                    <span aria-hidden="true" style="--i:16">s</span>
+                    <span aria-hidden="true" style="--i:17">t</span>
+                    <span aria-hidden="true" style="--i:18">r</span>
+                    <span aria-hidden="true" style="--i:19">a</span>
+                    <span aria-hidden="true" style="--i:20">&nbsp;</span>
+                    <span aria-hidden="true" style="--i:21">p</span>
+                    <span aria-hidden="true" style="--i:22">r</span>
+                    <span aria-hidden="true" style="--i:23">i</span>
+                    <span aria-hidden="true" style="--i:24">o</span>
+                    <span aria-hidden="true" style="--i:25">r</span>
+                    <span aria-hidden="true" style="--i:26">i</span>
+                    <span aria-hidden="true" style="--i:27">d</span>
+                    <span aria-hidden="true" style="--i:28">a</span>
+                    <span aria-hidden="true" style="--i:29">d</span>
+                </p>
+
+                <p class="descripcion">
+                    Elige el producto que te interesa y completa
+                    tu solicitud de reserva de manera sencilla.
+                    Podrás enviarnos los datos directamente
+                    por WhatsApp.
+                </p>
+
+                <div class="grupo-botones">
+
+                    <a href="#formulario-reserva" class="btn-degradado">
+                        REALIZAR MI RESERVA
+                    </a>
+
+                    <a href="catalogo.html" class="btn-degradado">
+                        VER PRODUCTOS
+                    </a>
+
+                </div>
+
+            </section>
+
+
+            <!-- HOJA Y LÁPIZ ANIMADOS -->
+            <section class="reserva-animacion">
+
+                <div class="reserva-escena" role="img"
+                     aria-label="Hoja de reserva y lápiz animados">
+
+                    <div class="reserva-hoja">
+
+                        <div class="reserva-hoja-titulo">
+                            MI RESERVA
+                        </div>
+
+                        <div class="reserva-linea"></div>
+                        <div class="reserva-linea"></div>
+                        <div class="reserva-linea"></div>
+                        <div class="reserva-linea reserva-linea-corta"></div>
+
+                        <div class="reserva-check">✓</div>
+
+                    </div>
+
+                    <div class="reserva-lapiz" aria-hidden="true">✎</div>
+
+                </div>
+
+                <p class="reserva-frase">
+                    «Cada gran compra comienza con una decisión».
+                </p>
+
+            </section>
+
+
+            <!-- PASOS DE RESERVA -->
+            <section class="reserva-seccion">
+
+                <div class="etiqueta-superior">
+                    RESERVAR ES MUY SENCILLO
+                </div>
+
+                <h2>ELIGE, COMPLETA Y ENVÍA</h2>
+
+                <div class="reserva-grid">
+
+                    <article class="reserva-tarjeta">
+
+                        <span class="reserva-numero">01</span>
+
+                        <h3>ELIGE</h3>
+
+                        <p>
+                            Explora nuestro catálogo y selecciona
+                            el producto que deseas consultar.
+                        </p>
+
+                    </article>
+
+                    <article class="reserva-tarjeta">
+
+                        <span class="reserva-numero">02</span>
+
+                        <h3>COMPLETA</h3>
+
+                        <p>
+                            Ingresa tus datos y los detalles
+                            del producto que te interesa.
+                        </p>
+
+                    </article>
+
+                    <article class="reserva-tarjeta">
+
+                        <span class="reserva-numero">03</span>
+
+                        <h3>ENVÍA</h3>
+
+                        <p>
+                            Prepara tu solicitud por WhatsApp
+                            para consultar disponibilidad
+                            y condiciones.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- FORMULARIO DE RESERVA -->
+            <section id="formulario-reserva" class="reserva-seccion">
+
+                <div class="etiqueta-superior">
+                    FORMULARIO DE SOLICITUD
+                </div>
+
+                <h2>COMPLETA TU RESERVA</h2>
+
+                <p class="reserva-subtexto">
+                    Completa los campos y pulsa el botón.
+                    WhatsApp se abrirá con tu solicitud preparada.
+                </p>
+
+                <div class="reserva-formulario-caja">
+
+                    <form id="formReserva">
+
+                        <div class="reserva-campo">
+                            <label for="nombre">NOMBRE COMPLETO</label>
+
+                            <input
+                                type="text"
+                                id="nombre"
+                                name="nombre"
+                                placeholder="Escribe tu nombre completo"
+                                autocomplete="name"
+                                maxlength="100"
+                                required>
+                        </div>
+
+                        <div class="reserva-campo">
+                            <label for="telefono">TELÉFONO DE CONTACTO</label>
+
+                            <input
+                                type="tel"
+                                id="telefono"
+                                name="telefono"
+                                placeholder="Ejemplo: 987654321"
+                                autocomplete="tel"
+                                maxlength="20"
+                                required>
+                        </div>
+
+                        <div class="reserva-campo">
+                            <label for="producto">PRODUCTO QUE DESEAS RESERVAR</label>
+
+                            <input
+                                type="text"
+                                id="producto"
+                                name="producto"
+                                placeholder="Ejemplo: Audífonos JBL"
+                                maxlength="120"
+                                required>
+                        </div>
+
+                        <div class="reserva-campo">
+                            <label for="cantidad">CANTIDAD</label>
+
+                            <input
+                                type="number"
+                                id="cantidad"
+                                name="cantidad"
+                                min="1"
+                                max="100"
+                                value="1"
+                                required>
+                        </div>
+
+                        <div class="reserva-campo">
+                            <label for="observaciones">OBSERVACIONES</label>
+
+                            <textarea
+                                id="observaciones"
+                                name="observaciones"
+                                rows="4"
+                                maxlength="500"
+                                placeholder="Escribe cualquier consulta adicional"></textarea>
+                        </div>
+
+                        <button
+                            type="submit"
+                            class="btn-degradado reserva-enviar">
+                            ENVIAR SOLICITUD POR WHATSAPP
+                        </button>
+
+                        <p class="reserva-aviso">
+                            La solicitud no confirma automáticamente
+                            una reserva. La disponibilidad y las
+                            condiciones se acuerdan por WhatsApp.
+                        </p>
+
+                    </form>
+
+                </div>
+
+            </section>
+
+
+            <!-- CONTACTO DIRECTO -->
+            <section class="reserva-seccion">
+
+                <div class="cierre-fiestas reserva-contacto">
+
+                    <h3>¡ESTAMOS PARA AYUDARTE!</h3>
+
+                    <p class="reserva-frase">
+                        «Cada gran elección merece una atención especial».
+                    </p>
+
+                    <p>
+                        Si necesitas información adicional,
+                        comunícate directamente con nosotros.
+                    </p>
+
+                    <div class="grupo-botones">
+
+                        <a
+                            href="https://wa.me/51938473146"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="caja-whatsapp reserva-whatsapp">
+                            WHATSAPP: 938 473 146
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
     </main>
 
+
+    <!-- PIE DE PÁGINA -->
     <footer>
-     
+        <p class="texto-footer">
+            FELICES 2027 PERÚ...
+        </p>
     </footer>
+
+
+    <!-- JAVASCRIPT: PREPARAR SOLICITUD POR WHATSAPP -->
+    <script>
+        document.getElementById("formReserva").addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            const nombre = document.getElementById("nombre").value.trim();
+            const telefono = document.getElementById("telefono").value.trim();
+            const producto = document.getElementById("producto").value.trim();
+            const cantidad = Number(document.getElementById("cantidad").value);
+            const observaciones = document.getElementById("observaciones").value.trim();
+
+            if (!nombre || !telefono || !producto ||
+                !Number.isInteger(cantidad) || cantidad < 1 || cantidad > 100) {
+                alert("Completa correctamente los campos obligatorios.");
+                return;
+            }
+
+            const mensaje =
+                "SOLICITUD DE RESERVA - GONZA IMPORTACIONES\n\n" +
+                "Nombre: " + nombre + "\n" +
+                "Teléfono: " + telefono + "\n" +
+                "Producto: " + producto + "\n" +
+                "Cantidad: " + cantidad + "\n" +
+                "Observaciones: " + (observaciones || "Ninguna") + "\n\n" +
+                "Deseo consultar disponibilidad y condiciones de reserva.";
+
+            const url = "https://wa.me/51938473146?text=" +
+                encodeURIComponent(mensaje);
+
+            window.open(url, "_blank", "noopener,noreferrer");
+        });
+    </script>
 
 </body>
 </html>
